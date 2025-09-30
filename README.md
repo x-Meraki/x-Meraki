@@ -1,4 +1,8 @@
-## Hi there 👋
+> "Remember, a wise person moves through his unhappiness alone, and whenever he is happy, he shares it with everyone. The fool does the opposite.”
+
+---
+
+Small things, a step at a time.
 
 <!--
 **x-Meraki/x-Meraki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
